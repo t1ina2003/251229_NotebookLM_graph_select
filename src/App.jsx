@@ -23,9 +23,8 @@ function App() {
 
     const zh = `資訊圖表設計。佈局採「${layoutData.label}」；風格要求「${styleData.label}」，採用${styleData.label.replace('風格', '')}插圖；配色柔和無輪廓線，呈現${reqData.desc.replace('適合', '')}的極簡感。`;
 
-    // Simple English translation construction for demo purposes
-    // In a real app, these mappings would be in the data objects
-    const en = `Infographic design. Layout: ${layoutData.label.split(' ')[0]}. Visual Style: ${styleData.label.split(' ')[0]}, featuring ${styleData.label.split(' ')[0]} illustration. Flat color palette, no outlines, presenting a minimalist feel suitable for ${reqData.id}.`;
+    // Improved English prompt using proper translations
+    const en = `Infographic design. Layout: ${layoutData.enLabel}. Visual Style: ${styleData.enLabel}, featuring ${styleData.enLabel.replace(' Style', '').toLowerCase()} illustration. Flat color palette, no outlines, presenting a minimalist feel suitable for ${reqData.enLabel.toLowerCase()}.`;
 
     setPrompts({ zh, en });
   };
