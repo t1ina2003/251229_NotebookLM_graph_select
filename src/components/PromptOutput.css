@@ -1,0 +1,77 @@
+.prompt-output-column {
+    flex: 1;
+    background: rgba(10, 10, 10, 0.8);
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    min-width: 320px;
+}
+
+.output-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    text-align: left;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.lightning-icon {
+    color: #00d2ff;
+}
+
+.prompt-card {
+    background: #1a1a1a;
+    border-radius: 12px;
+    padding: 1rem;
+    border: 1px solid #333;
+    text-align: left;
+}
+
+.prompt-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    font-size: 0.8rem;
+    color: #888;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.copy-btn {
+    background: #fff;
+    color: #000;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.copy-btn:hover {
+    opacity: 0.9;
+}
+
+.prompt-content {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #e0e0e0;
+    white-space: pre-wrap;
+    font-family: 'Inter', sans-serif;
+}
+
+.prompt-content.english {
+    color: #aaa;
+    font-size: 0.9rem;
+}
